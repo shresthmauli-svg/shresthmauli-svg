@@ -38,15 +38,19 @@ A full-stack **Top-Down Splay Tree** and **LRU Cache** visualization tool built 
 An interactive **Steel Mill Shape & Flatness Analyzer Dashboard** built with Python, Streamlit, Plotly, NumPy, and Pandas.
 - **Core Capabilities:** Deterministic Coil ID (`SHA-256`) synthetic surface waveform simulation across an `80 × 100` mesh, synchronized 3D surface (`go.Surface`) and 2D contour (`go.Heatmap`) visualization, interactive transverse and longitudinal cross-section slicing, vectorized strip flatness index (`I-Units`) calculation, threshold-based anomaly alerting (`Peak Height Rz`, `Mean μ`, `Std Dev σ`, `Max Strain`), and CSV elevation export (`coil_defect_map.csv`).
 
+### 5. [Industrial Surface Anomaly Detector](https://github.com/shresthmauli-svg/industrial-surface-anomaly-detector)
+A machine learning and computer vision inspection dashboard built with **Python, TensorFlow/Keras, OpenCV, and Streamlit** on the MVTec AD Hazelnut surface benchmark.
+- **Core Capabilities:** MobileNetV2 transfer-learning binary anomaly classifier (`anomaly_detector_improved.h5`) with dynamic sensitivity threshold & 5-tier severity scoring, `Conv_1` Grad-CAM visual attention heatmaps, and lightweight U-Net pixel-level defect segmentation (`unet_segmenter.h5`) with contour localization.
+
 ---
 
 ## Technical Skills
 
 - **Languages:** JavaScript (ES6+), Python, SQL
 - **Backend Development:** Node.js, Express, REST API Design, JWT Authentication, Role-Based Access Control (RBAC), Request Validation (Zod, express-validator), Offline Synchronization & Idempotency
-- **Frontend & Visualization:** React, Vite, Tailwind CSS, React Router, HTML/CSS, Streamlit, Plotly
+- **Frontend & Visualization:** React, Vite, Tailwind CSS, React Router, HTML/CSS, Streamlit, Plotly, Matplotlib
 - **Databases & Data Processing:** PostgreSQL (schema migrations, transactions, indexing), SQLite (`better-sqlite3`, relational constraints), NumPy, Pandas
-- **AI / ML & Analytics:** Property Prediction Through Machine Learning, Industrial Steel-Strip Analysis *(from Tata Steel Limited internship)*
+- **AI / ML & Computer Vision:** TensorFlow, Keras (`MobileNetV2` transfer learning, U-Net segmentation), Grad-CAM explainability, OpenCV, scikit-learn; Property Prediction Through Machine Learning & Industrial Steel-Strip Analysis *(Tata Steel Limited internship)*
 - **Tools & Testing:** Git, GitHub, GitHub Actions CI, Jest, Supertest, `pg-mem`, Helmet, `express-rate-limit`
 
 ---
