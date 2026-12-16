@@ -34,22 +34,18 @@ A full-stack hostel student and room allocation management application built wit
 A full-stack **Top-Down Splay Tree** and **LRU Cache** visualization tool built with Node.js/Express, React, D3.js, and Tailwind CSS.
 - **Attribution & My Contributions:** The core repository, top-down splay tree backend, D3 visualization, and LRU cache demo were authored by **Zyforaa** (`31a4c5e`). My contributions (`82ac880`, `3c92d75`) focus on adding the interactive **Code Implementation** reference panel (`CodeImplementation.jsx`), integrating it into the React UI and styling, and cleaning up documentation.
 
----
-
-## Upcoming Project *(In Planning)*
-
-### Digital Twin Dashboard – Steel Strip Inspection
-- **Focus:** An upcoming portfolio project building on my Tata Steel internship experience in industrial steel-strip analysis.
-- **Planned Scope:** Exploring 3D steel-strip visualization, 2D contour analysis, transverse and longitudinal slicing, flatness analysis, and anomaly visualization. *(Planned — repository not yet created.)*
+### 4. [Digital Twin Dashboard – Steel Strip Inspection](https://github.com/shresthmauli-svg/digital-twin-steel-strip-inspection)
+An interactive **Steel Mill Shape & Flatness Analyzer Dashboard** built with Python, Streamlit, Plotly, NumPy, and Pandas.
+- **Core Capabilities:** Deterministic Coil ID (`SHA-256`) synthetic surface waveform simulation across an `80 × 100` mesh, synchronized 3D surface (`go.Surface`) and 2D contour (`go.Heatmap`) visualization, interactive transverse and longitudinal cross-section slicing, vectorized strip flatness index (`I-Units`) calculation, threshold-based anomaly alerting (`Peak Height Rz`, `Mean μ`, `Std Dev σ`, `Max Strain`), and CSV elevation export (`coil_defect_map.csv`).
 
 ---
 
 ## Technical Skills
 
-- **Languages:** JavaScript (ES6+), SQL
+- **Languages:** JavaScript (ES6+), Python, SQL
 - **Backend Development:** Node.js, Express, REST API Design, JWT Authentication, Role-Based Access Control (RBAC), Request Validation (Zod, express-validator), Offline Synchronization & Idempotency
-- **Frontend Development:** React, Vite, Tailwind CSS, React Router, HTML/CSS *(via project implementations and team forks)*
-- **Databases:** PostgreSQL (schema migrations, transactions, indexing), SQLite (`better-sqlite3`, relational constraints)
+- **Frontend & Visualization:** React, Vite, Tailwind CSS, React Router, HTML/CSS, Streamlit, Plotly
+- **Databases & Data Processing:** PostgreSQL (schema migrations, transactions, indexing), SQLite (`better-sqlite3`, relational constraints), NumPy, Pandas
 - **AI / ML & Analytics:** Property Prediction Through Machine Learning, Industrial Steel-Strip Analysis *(from Tata Steel Limited internship)*
 - **Tools & Testing:** Git, GitHub, GitHub Actions CI, Jest, Supertest, `pg-mem`, Helmet, `express-rate-limit`
 
